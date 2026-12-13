@@ -15,4 +15,5 @@ By analyzing past earthquake data like magnitude, depth, and location, the model
 ## Technologies Used
 - Python
 - Machine Learning - Pandas, NumPy, Scikit-learn
-- Full Stack Development - HTML, CSS, JavaScript, React, Node.js, MongoDB
+- Full Stack Development - HTML, CSS, JavaScript,etc.
+- 
